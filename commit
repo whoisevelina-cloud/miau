@@ -1,0 +1,27 @@
+Acest repository conține lucrările mele de laborator realizate în cadrul disciplinei, precum și prototipuri și materiale utilizate în procesul de învățare.
+Scopul lucrării este: Familiarizarea cu platforma GitHub, crearea și gestionarea repository-urilor, încărcarea fișierelor și colaborarea prin intermediul branch-urilor, Pull Requests și Issues.
+Sarcini realizate:
+Crearea unui repository GitHub.
+Încărcarea fișierelor.
+Editarea fișierului README.md.
+Organizarea fișierelor în foldere.
+Lucrul cu branch-uri.
+Crearea Pull Requests și Issues.
+Colaborarea cu alți utilizatori.
+Prototipuri Figma
+Maket 1: https://www.figma.com/design/cMiNFLL1wBlKdtrNLyXm0n/Laborator-UI-Libraries?t=3VbpUczJrqjseUBA-0
+Maket 2: https://www.figma.com/design/wWuHdaF4uZCGqM1uKMCyFf/Untitled?t=2dazSFzV7r1VWYuD-0
+Maket 3: https://www.figma.com/design/6jtHlzUXuuFiq0p3PZ37ZQ/miau?node-id=0-1&p=f&t=Mn7Y73QIZZXmvE5U-0
+Maket 4: https://www.figma.com/design/6jtHlzUXuuFiq0p3PZ37ZQ/miau?node-id=0-1&p=f&t=Mn7Y73QIZZXmvE5U-0
+Structura proiectului
+miau
+laborator
+├── README.md
+ Screenshot_1.png
+ Screenshot_2.png
+ Screenshot_3.png
+ Screenshot_4.png
+
+Autor
+Nume și prenume: Spinu Evelina
+Grupa: P-2523
