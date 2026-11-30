@@ -1,0 +1,1 @@
+Proiectul a fost realizat în cadrul lucrării de laborator, având ca scop familiarizarea cu platforma GitHub și utilizarea principalelor sale funcționalități. Au fost create și organizate fișiere, adăugate materiale și prototipuri Figma, precum și exersate funcțiile de colaborare, branch-uri, Pull Requests și Issues.
